@@ -1,0 +1,35 @@
+Keep;Transcript #;Start Time;End Time;Text;Reference Segment;Match %;Status;Intro Tag;Commentez Tag;Tippee Tag;Abonnez Tag;Zoom
+X;1;00:00:00:00;00:00:02:27;Que se passe-t-il à Tokyo le 15 janvier 1984 ?;Pub auto-montage controlé Que se passe-t-il à Tokyo, le 15 janvier 1984 ? Il;72.4%;ANCHOR_T1;;;;;
+X;2;00:00:02:27;00:00:12:25;Il fait 30 degrés, Harakimori Kami roule à 20 km heure sur 30 km dans une voiture Ferrari de 10 tonnes sur 10 km et il émet 90 décibels.;fait 30 degré, Haraki Murakami roule à 20km/h sur 30 km dans une voiture Ferrari de 10 tonnes sur 10 kilomètre et il émet 90 décibel.;91.8%;ANCHOR_T2;;;;;
+X;3;00:00:14:18;00:00:18:25;Il pousse la porte du petit studio Ghibli de 100 mètres carrés.;Il pousse la porte du petit Studio Ghibli de 100 metre carré. Il;97.3%;ANCHOR_T3;;;;;
+X;4;00:00:18:25;00:00:31:19;Il remporte 15 millions de yens pour le nouveau film Princesse Mononoke et arrive en première place au box-office.;remporte 15 million de yen pour le nouveau film princesse mononoke et arrive en premiere place au box office;98.3%;ANCHOR_T4;;;;;
+X;5;00:00:33:07;00:00:34:23;Tout le monde en parle sur Twitter.;Tout le monde en parle sur twitter;100.0%;ANCHOR_T5;;;;;
+X;6;00:00:35:07;00:00:36:08;Hashtag écologie.;ecologie;66.4%;ANCHOR_T6;;;;;
+X;7;00:00:45:00;00:00:47:04;Harakim Okami déclare, je cite,;Haraki Murakami déclare, je cite;87.3%;ANCHOR_T7;;;;;
+X;8;00:00:48:25;00:00:51:13;Tout vient à point, à qui sait attendre.;tout vient à point à qui sait attendre”;100.0%;ANCHOR_T8;;;;;
+X;9;00:00:58:13;00:01:01:08;Ce que je viens de dire est faux, à 100%.;Ce que je viens de dire est faux à 100;100.0%;ANCHOR_T9;Intro;;;;Z
+X;10;00:01:08:14;00:01:11:25;Mais tout a été monté automatiquement, sans monteur.;mais tout a été monté;61.2%;ANCHOR_T10;;;;;
+;11;00:01:12:11;00:01:27:15;M les zooms tout a mont par le site automontage Que fait automontage;;;TRANS_NO_MATCH_T11;;;;;
+X;12;00:01:27:15;00:01:44:14;Automontage identifie automatiquement les mots clés, les chiffres clés et les appels à l'action.;automatiquement sans monteur, même les zoom. Tout ça a été monté par le site auto-montage.com Que fais auto montage ? Auto-montage;40.4%;FUZZY_T12;;;;;
+X;13;00:01:44:14;00:01:56:05;Par exemple, abonnez-vous, commentez cette vidéo et faites un don sur Tipeee ou Patreon.;identifie automatiquement : Par exemple : abonnez vous, commentez, faite un don;58.9%;ANCHOR_T13;;Commentez;Tippee;Abonnez;Z
+X;14;00:01:56:05;00:02:03:08;et puis aussi suivez-nous sur les réseaux sociaux Instagram, Facebook, Twitter et Youtube.;Et suivez nous sur les réseaux sociaux instagram, Facebook, Twitter et Youtube;93.6%;ANCHOR_T14;;;;;
+X;15;00:02:03:08;00:02:14:13;En accompagnant votre rush vidéo brute d'un document texte ou html,;En accompagnant votre rush video brut d’un document text ou html;97.7%;ANCHOR_T15;;;;;
+X;16;00:02:14:13;00:02:21:29;Automontage va aussi identifier les titres, les points ou les tirés, les passages en gras pour;auto-montage va aussi identifier les titres, les points ou tiret, les passage en gras pour;95.5%;ANCHOR_T16;;;;;
+X;17;00:02:21:29;00:02:31:16;afficher le texte mais aussi les liens vers des sites internet, vers des articles;afficher le texte. Dans votre doc vous pouvez aussi mettre des liens vers des sites internet : vers des articles;79.9%;ANCHOR_T17;;;;;
+X;18;00:02:31:16;00:02:40:23;ou vers des images qu va animer Et vous pouvez aussi mettre des liens vers des vid;ou vers des images qu’on va animer. Et vous pouvez aussi mettre des liens vers des vidéo. Elle s’afficheront;87.6%;ANCHOR_T18;;;;;
+;19;00:02:44:02;00:02:48:08;Elles s'afficheront avec une barre qui se remplit jusqu'à la fin du lien.;;;TRANS_PRE_REPEAT_T19;;;;;
+;20;00:02:50:08;00:02:50:22;Hypertexte.;;;TRANS_PRE_REPEAT_T20;;;;;
+X;21;00:02:51:14;00:02:55:06;Elles s'afficheront avec une barre qui se remplit jusqu'à la fin du lien hypertexte.;avec une barre qui se remplit jusqu’à la fin du lien hypertexte.;86.0%;ANCHOR_T21;;;;;
+X;22;00:02:56:02;00:02:59:20;Et si vous ajoutez le mot extrait après un lien vers une vidéo,;Et si vous ajoutez le mot “extrait” après un lien vers une;94.4%;ANCHOR_T22;;;;;
+X;23;00:02:59:20;00:03:03:22;la vidéo sera intercalée au montage en gardant le son.;vidéo, la vidéo sera intercalé au montage en gardant le son.;94.4%;ANCHOR_T23;;;;;
+X;24;00:03:07:19;00:03:13:08;Si vous voulez, vous pouvez indiquer ou couper les vidéos au début ou à la fin, ou les deux.;Si vous voulez, vous pouvez indiquer ou couper les vidéos au début (00:05- ) ou à la fin (-10:02) ou les deux;95.1%;ANCHOR_T24;;;;;
+X;25;00:03:13:08;00:03:36:11;Et si vous ratez une prise, Outmontage élimine les mauvaises prises et garde la dernière.;00:05-10:02). Et si vous ratez une prise Aut..… Et si vous ratez une prise, Auto-montage élimine les mauvaises prises et garde la dernière;81.2%;ANCHOR_T25;;;;;
+X;26;00:03:36:11;00:03:51:15;On vous conseille de bien suivre votre texte ou prompteur et de ne pas faire trop de commentaires;On vous conseille de bien suivre votre script ou prompteur et de nous l’envoyer et de ne pas faire trop de commentaire;85.9%;ANCHOR_T26;;;;;
+X;27;00:03:51:15;00:04:05:11;en dehors de votre script Mais faites autant de prises que vous voulez et faites des pauses pour respirer;en dehors de votre script. Mais faite autant de prise que vous voulez et faite des pauses pour respirer;100.0%;ANCHOR_T27;;;;;
+X;28;00:04:05:16;00:04:08:14;car automontage élimine aussi les silences.;car … Auto-montage élimine aussi les silences;100.0%;ANCHOR_T28;;;;;
+X;29;00:04:08:14;00:04:26:22;envoyez nous votre rush vidéo brut accompagné de votre doc ou html avec les liens et on vous;Envoyez-nous votre rush vidéo brut accompagné de votre doc ou html avec les liens… et;93.6%;ANCHOR_T29;;;;;
+X;30;00:04:26:22;00:04:34:05;montre tout ça pour vous en dix minutes on vous envoie le résultat final on vous renvoie le;on monte tout ça pour vous en 10 minutes. On vous envoie le;69.9%;ANCHOR_T30;;;;;Z1
+X;31;00:04:34:05;00:04:39:20;résultat final pas besoin de faire de montage et même si vous voulez faire des modifications;résultat final… pas besoin de faire de montage ! Et même si vous voulez faire des modifications;96.9%;ANCHOR_T31;;;;;Z2
+X;32;00:04:39:20;00:04:49:08;de montage on vous envoie aussi les fichiers pour Hadoop Premier et DaVinci Resolve.;de montage, on vous envoie aussi les fichiers pour Adobe Premiere et Davinici Resolve;96.6%;ANCHOR_T32;;;;;
+X;33;00:04:49:08;00:05:03:09;Vous pouvez aussi nous envoyer votre musique, votre générique et votre logo et on l'ajoutera;Vous pouvez aussi nous envoyer votre musique, votre générique et votre logo et on l’ajoutera à;97.6%;ANCHOR_T33;;;;;
+X;34;00:05:03:09;00:05:14:13;la vidéo automatiquement. Envoyez-nous votre vidéo sur automontage.com;la vidéo automatiquement. Envoyez nous votre video sur auto-montage.com;96.9%;ANCHOR_T34;;;;;
